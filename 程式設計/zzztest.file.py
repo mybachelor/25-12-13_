@@ -1,0 +1,7 @@
+app=open("alter.text",mode="w",encoding="utf-8")
+app.write("23,2,41,45,66,99,5,2")
+app.close()
+app = open("alter.text", mode="r", encoding="utf-8")
+content = app.read()
+print(content)
+app.close()
